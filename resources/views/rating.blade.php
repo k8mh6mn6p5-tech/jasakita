@@ -1,0 +1,1 @@
+<span class="rating"><x-i n="star"/> @if($p->ratings_count){{ number_format($p->ratings_avg_rating,1,',','.') }} <small>({{ $p->ratings_count }} ulasan)</small>@else<small>Belum ada ulasan</small>@endif</span>

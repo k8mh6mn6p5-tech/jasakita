@@ -1,0 +1,26 @@
+PHPUnit 12.5.50 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.5.3
+Configuration: phpunit.xml
+
+Time: 00:00.969, Memory: 58.50 MB
+
+Jasa Kita (Tests\Feature\JasaKita)
+ ✔ Ac01 register login logout
+ ✔ Ac02 duplicate and admin registration
+ ✔ Ac03 filter and visibility
+ ✔ Ac04 pending privacy and price
+ ✔ Ac05 accept conflict and finality
+ ✔ Ac06 completion review and crud
+ ✔ Ac07 no premature reviews
+ ✔ Ac08 moderation
+ ✔ Ac09 role access
+ ✔ Pages and catalog rules
+ ✔ Profile and upload
+ ✔ Order rules and worker cancellation
+ ✔ Account and password verification
+ ✔ Portfolio and different skill
+ ✔ Search with 100 profiles and 300 reviews
+
+OK (15 tests, 184 assertions)
+{"tool":"phpunit","result":"passed","tests":15,"passed":15,"assertions":184,"duration_ms":969}
